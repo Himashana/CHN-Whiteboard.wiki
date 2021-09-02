@@ -49,30 +49,6 @@ CHN-Whiteboard-x.x.x/
 | 1.0.1   | May 21, 2021           | Jun 30, 2021           | :x: |https://github.com/Himashana/CHN-Whiteboard/releases/tag/v1.0.1 |
 | 1.0.0   | May 16, 2021           | Jun 10, 2021           | :x: |Link not found!|
 
-## Prerequisites
-
-> If you use [CHN-Whiteboard-Installer](https://himashana.github.io/CHN-Whiteboard-Installer/), prerequisites will automatically install in your computer.
-
-1. Python latest version
-
-2. tqdm
-   ```text
-   py -m pip install tqdm
-   ```
-3. requests
-   ```text
-   py -m pip install requests
-   ```
-4. PyQt5
-   ```text
-   py -m pip install PyQt5
-   ```   
-   
-5. PyQtWebEngine
-   ```text
-   py -m pip install PyQtWebEngine
-   ```     
-See CHN Whiteboard Installation guide : [https://chnsoftwaredevelopers.com/CHN-Classroom/Whiteboard/CHN-Whiteboard-install-assistant/](https://chnsoftwaredevelopers.com/CHN-Classroom/Whiteboard/CHN-Whiteboard-install-assistant/)
 
 
 # Execute CHN Whiteboard from command prompt
