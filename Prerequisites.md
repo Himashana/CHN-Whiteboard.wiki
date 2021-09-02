@@ -40,3 +40,5 @@ or
    pip install PyQtWebEngine
    ```     
 See CHN Whiteboard Installation guide : [https://chnsoftwaredevelopers.com/CHN-Classroom/Whiteboard/CHN-Whiteboard-install-assistant/](https://chnsoftwaredevelopers.com/CHN-Classroom/Whiteboard/CHN-Whiteboard-install-assistant/)
+
+Next [Install CHN Whiteboard](https://github.com/Himashana/CHN-Whiteboard/wiki/Install-CHN-Whiteboard)
