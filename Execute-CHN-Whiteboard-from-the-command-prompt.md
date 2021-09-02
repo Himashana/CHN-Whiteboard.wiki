@@ -1,0 +1,16 @@
+# Execute CHN Whiteboard from the command prompt
+
+1. Seach command prompt, right-click on it and click 'Run as administrator.
+2. Then change the file path to the installed folder using the following commands.
+
+    ```text
+     cd C:\Program Files (x86)\CHN Software Developers\CHN-Whiteboard-1.2\CHN_Whiteboard
+     ``` 
+    or   
+     ```text
+     cd C:\Program Files\CHN Software Developers\CHN-Whiteboard-1.2\CHN_Whiteboard
+     ``` 
+    > If you installed CHN Whiteboard in another folder, use that file path (remember to type cd before type the file path).
+# ## 
+
+3. Now type `execute.py` or `py execute.py` to initialize the application.
