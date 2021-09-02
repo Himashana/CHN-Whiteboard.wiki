@@ -50,15 +50,3 @@ CHN-Whiteboard-x.x.x/
 | 1.0.0   | May 16, 2021           | Jun 10, 2021           | :x: |Link not found!|
 
 
-
-# Execute CHN Whiteboard from command prompt
-
-  ```text
-  cd C:\Program Files (x86)\CHN Software Developers\CHN-Whiteboard-1.2\CHN_Whiteboard
-   ``` 
-   
-   ```text
-   cd C:\Program Files\CHN Software Developers\CHN-Whiteboard-1.2\CHN_Whiteboard
-   ``` 
-
-# ## 
