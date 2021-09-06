@@ -14,3 +14,27 @@
 # ## 
 
 3. Now type `execute.py` or `py execute.py` to initialize the application.
+
+# Create a shortcut
+
+## Step 1
+Open Notepad
+
+## Step 2
+Copy and paste these commands.
+
+```text
+@echo off
+rem --------------------------------------------------
+rem cd <CHN Whiteboard installed file path>
+rem --------------------------------------------------
+
+cd C:\Program Files (x86)\CHN Software Developers\CHN-Whiteboard-1.2\CHN_Whiteboard
+execute.py
+pause
+```
+## Step 3
+Select "Encoding: ANSI"
+
+## Step 4
+Save the file with the extension ".bat" (eg. CHN-Whiteboard.bat).
