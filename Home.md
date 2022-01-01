@@ -7,7 +7,7 @@ CHN Software Developers product
 CHN Whiteboard is an Online Whiteboard Platform. You must need an internet connection to work with CHN Whiteboard.
 
 
-> Get last updates : [_https://chnsoftwaredevelopers.com/classroom/Whiteboard/Whiteboard App/Update.html_](https://chnsoftwaredevelopers.com/classroom/Whiteboard/Whiteboard%20App/Update.html)
+> Get latest updates : [_https://chnsoftwaredevelopers.com/classroom/Whiteboard/Whiteboard App/Update.html_](https://chnsoftwaredevelopers.com/classroom/Whiteboard/Whiteboard%20App/Update.html)
 > 
 > CHN Whiteboard Installation guide : [https://chnsoftwaredevelopers.com/CHN-Classroom/Whiteboard/CHN-Whiteboard-install-assistant/](https://chnsoftwaredevelopers.com/CHN-Classroom/Whiteboard/CHN-Whiteboard-install-assistant/)
 > 
@@ -31,8 +31,10 @@ CHN-Whiteboard-x.x.x/
 │   │   ├── assets.txt
 │   ├── CSSrefresh.js
 │   ├── Update.js
+|   ├── index.html
 │   ├── Whiteboard.html
-│   ├── execute.py
+│   ├── execute.bat
+|   ├── execute.py
 │   ├── run.js
 │   ├── service.js
 │   ├── stoped.html
@@ -45,8 +47,8 @@ CHN-Whiteboard-x.x.x/
 
 | Version | Released date          | End-of-service         | Supported          | Download           |
 | ------- | ---------------------- | ---------------------- | ------------------ | ------------------ |
-| 1.2.0   | Jun 16, 2021           | Sep 30, 2021           | ✅ |https://github.com/Himashana/CHN-Whiteboard/releases/tag/v1.2.0 |
-| 1.0.1   | May 21, 2021           | Jun 30, 2021           | :x: |https://github.com/Himashana/CHN-Whiteboard/releases/tag/v1.0.1 |
+| 1.2.0_**[LTS]**_   | Jun 16, 2021           | Sep 30, 2021           | ✅ |https://himashana.github.io/CHN-Whiteboard-Installer |
+| 1.0.1   | May 21, 2021           | Jun 30, 2021           | :x: |Link not found!|
 | 1.0.0   | May 16, 2021           | Jun 10, 2021           | :x: |Link not found!|
 
 
