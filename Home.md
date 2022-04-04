@@ -47,16 +47,6 @@ CHN-Whiteboard-1.3/
 └── CHNWhiteboard.bat
     
 ```
-## Released versions
-
-| Version | Released date          | End-of-service         | Supported          | Download           |
-| ------- | ---------------------- | ---------------------- | ------------------ | ------------------ |
-| 1.3.0   | Mar 12, 2022           | June 15, 2022          | :white_check_mark: |https://github.com/Himashana/CHN-Whiteboard/releases/tag/v1.3.0|
-| 1.2.0_**[LTS]**_   | Jun 16, 2021           | Sep 30, 2021           | :white_check_mark: |https://himashana.github.io/CHN-Whiteboard-Installer|
-| 1.0.1   | May 21, 2021           | Jun 30, 2021           | :x: |Link not found!|
-| 1.0.0   | May 16, 2021           | Jun 10, 2021           | :x: |Link not found!|
-
-
 ## Install Prerequisites
 -----------------------------------------------
 > Read [next](https://github.com/Himashana/CHN-Whiteboard/wiki/Prerequisites#prerequisites) page.
