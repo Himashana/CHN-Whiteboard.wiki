@@ -4,7 +4,7 @@
 
 ### 1. Python latest version
 
-> Why python? : Some scripts containing in CHN Whiteboard is written in python. Therefore, python needs to execute this project.
+> Why python? : CHN Whiteboard desktop runtime environment has been made with python. therefore python needs to execute this application.
 
 ### 2. tqdm
    ```text
@@ -42,3 +42,7 @@ or
 See CHN Whiteboard Installation guide : [https://chnsoftwaredevelopers.com/CHN-Classroom/Whiteboard/CHN-Whiteboard-install-assistant/](https://chnsoftwaredevelopers.com/CHN-Classroom/Whiteboard/CHN-Whiteboard-install-assistant/)
 
 Next [Install CHN Whiteboard](https://github.com/Himashana/CHN-Whiteboard/wiki/Install-CHN-Whiteboard)
+
+## Install CHN Whiteboard
+-----------------------------------------------
+> Read [next](https://github.com/Himashana/CHN-Whiteboard/wiki/Install-CHN-Whiteboard#install-chn-whiteboard) page.
