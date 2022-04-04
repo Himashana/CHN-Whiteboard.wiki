@@ -1,5 +1,11 @@
 # Execute CHN Whiteboard from the command prompt
 
+# Version 1.3.0 (Latest)
+1. Seach command prompt, right-click on it and click 'Run as administrator.
+2. Type the command **'CHNWhiteboard'** to execute the application.
+> During the installation process, it will create environmental variables. Therefore, you can simply execute the application by typing the command **'CHNWhiteboard'**.
+
+# Version 1.2.0 or Bellow
 1. Seach command prompt, right-click on it and click 'Run as administrator.
 2. Then change the file path to the installed folder using the following commands.
 
@@ -38,3 +44,7 @@ Select "Encoding: ANSI"
 
 ## Step 4
 Save the file with the extension ".bat" (eg. CHN-Whiteboard.bat).
+
+## Update CHN Whiteboard
+-----------------------------------------------
+> Read [next](https://github.com/Himashana/CHN-Whiteboard/wiki/Update-CHN-Whiteboard) page.
